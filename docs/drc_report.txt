@@ -1,0 +1,71 @@
+** Drc report for usbc_pd_trigger.kicad_pcb **
+** Created on 2026-12-26 07:33:34 **
+
+** Found 17 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(6.0000 mm, 16.5000 mm): Reference 'D3'
+    @(4.2300 mm, 16.2700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(6.5700 mm, 29.0000 mm): Reference 'C1'
+    @(5.9100 mm, 29.7113 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0700 mm, 15.5000 mm): Reference 'R3'
+    @(20.0225 mm, 15.7373 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(18.0225 mm, 15.7373 mm): Line on F.Silkscreen
+    @(18.0700 mm, 15.5000 mm): Reference 'R2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(13.1700 mm, 9.5000 mm): Reference 'R8'
+    @(12.6800 mm, 0.7390 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(13.1700 mm, 9.5000 mm): Reference 'R8'
+    @(2.4000 mm, 10.1000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(12.7500 mm, 5.0000 mm): Reference 'C6'
+    @(12.6800 mm, 0.7390 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(15.1225 mm, 9.7373 mm): Line on F.Silkscreen
+    @(15.1200 mm, 8.0000 mm): Reference 'SW1'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(20.0700 mm, 27.5000 mm): Reference 'C4'
+    @(20.0100 mm, 27.6406 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(20.0700 mm, 27.5000 mm): Reference 'C4'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(20.0700 mm, 15.5000 mm): Reference 'R3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(18.0700 mm, 15.5000 mm): Reference 'R2'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(18.0700 mm, 27.5000 mm): Reference 'C3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(15.1200 mm, 8.0000 mm): Reference 'SW1'
+[lib_footprint_mismatch]: Footprint 'Diodes_PowerDI3333-8' does not match copy in library 'Package_SON'.
+    Local override; Severity: warning
+    @(6.0000 mm, 14.5000 mm): Footprint Q1
+[lib_footprint_mismatch]: Footprint 'QFN-24-1EP_4x4mm_P0.5mm_EP2.75x2.75mm' does not match copy in library 'Package_DFN_QFN'.
+    Local override; Severity: warning
+    @(12.5000 mm, 24.0000 mm): Footprint U1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(0.0000 mm, 38.5000 mm): Line on Edge.Cuts
+    @(0.5700 mm, 14.5000 mm): Reference 'R6'
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
